@@ -1,0 +1,2 @@
+ALTER TABLE menu_items
+ADD COLUMN IF NOT EXISTS category VARCHAR(100) DEFAULT 'General';
