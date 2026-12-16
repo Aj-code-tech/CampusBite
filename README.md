@@ -2,6 +2,15 @@
 
 A full-stack campus cafeteria ordering application that allows students to browse food items, manage carts, place orders, make online payments, and track order status in real time. Admins can manage menu items, inventory, orders, and analytics.
 
+## 🚀 Live Demo
+
+- **Frontend:** https://campus-bite-six-mu.vercel.app/
+- **Backend API:** https://campusbite-ybbg.onrender.com
+- **API Health Check:** https://campusbite-ybbg.onrender.com/health
+- **Menu API:** https://campusbite-ybbg.onrender.com/api/v1/menu
+
+
+
 ## 🚀 Features
 
 ### Student Features
